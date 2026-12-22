@@ -1,0 +1,665 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<style>button {
+    background-color: #76533A;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #543A29;
+}
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #F2E9DC;
+        color: #543A29;
+    }
+
+    header {
+        background-color: #543A29;
+        color: #F2E9DC;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    header h1 {
+        font-size: 48px;
+        letter-spacing: 5px;
+        margin: 0;
+    }
+
+    header p {
+        letter-spacing: 2px;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: auto;
+        padding: 40px 20px;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 28px;
+    }
+
+    main > p {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    section {
+        background-color: #FFFAF3;
+        border: 1px solid #D8C3A5;
+        border-left: 6px solid #76533A;
+        border-radius: 15px;
+        padding: 25px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 12px #543A2915;
+    }
+
+    section h3 {
+        color: #76533A;
+        margin-top: 0;
+    }
+
+    section p {
+        line-height: 1.6;
+    }
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QRİZ - Tara, Keşfet, Öğren!</title>
+</head>
+<body>
+
+    
+<header id="anasayfa" style="background-color: #F2E9DC; padding: 12px 25px; border-bottom: 1px solid #D8C3A5;">
+
+    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px;">
+
+        <a href="#anasayfa">
+            <img src="images/logo.png"
+            alt="QRİZ"
+            style="width: 150px; display: block; border-radius: 8px;">
+        </a>
+
+        <nav style="display: flex; gap: 20px; flex-wrap: wrap;">
+
+            <a href="#anasayfa" style="color: #543A29; text-decoration: none; font-weight: bold;">Ana Sayfa</a>
+
+            <a href="#hakkimizda" style="color: #543A29; text-decoration: none; font-weight: bold;">Hakkımızda</a>
+
+            <a href="#istasyonlar" style="color: #543A29; text-decoration: none; font-weight: bold;">İstasyonlar</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+    <main>
+        
+
+
+<div style="margin-bottom: 30px;">
+
+    <a href="#istasyonlar"
+    aria-label="Keşfe Başla - Öğrenme İstasyonları"
+    style="display: block;">
+
+        <img src="images/banner.jpg.png"
+        alt="QRİZ - Tarihin izini sürmeye hazır mısın? Tara, Keşfet, Öğren!"
+        style="width: 100%; height: auto; display: block; border-radius: 20px;">
+
+    </a>
+
+</div>
+
+<div id="hakkimizda" style="background-color: #FFFAF3; padding: 35px 25px; border-radius: 20px; text-align: center; margin-bottom: 30px; border: 1px solid #D8C3A5;">
+
+    <p style="color: #76533A; letter-spacing: 3px;">
+        BİZ KİMİZ?
+    </p>
+
+    <h2 style="font-size: 30px; color: #543A29;">
+        QRİZ Nedir?
+    </h2>
+
+    <p style="font-size: 17px; line-height: 1.8; max-width: 750px; margin: 15px auto;">
+        QRİZ, müze ziyaretlerini eğlenceli, interaktif ve kalıcı bir öğrenme deneyimine dönüştürmeyi amaçlayan QR kod tabanlı bir eğitim uygulamasıdır.
+    </p>
+
+    <p style="font-size: 17px; line-height: 1.8; max-width: 750px; margin: 15px auto;">
+        Ziyaretçiler, öğrenme istasyonlarındaki QR kodları okutarak tarihî eserlerin hikâyelerini keşfedebilir, ilginç bilgiler öğrenebilir ve mini quizlerle bilgilerini test edebilir.
+    </p>
+
+    <p style="font-weight: bold; color: #76533A; font-size: 20px;">
+        Geçmişi teknolojiyle buluşturuyoruz!
+    </p>
+
+</div>
+
+<div style="text-align: center; margin: 40px 0;">
+
+    <h2 style="font-size: 30px; color: #543A29;">
+        QRİZ Nasıl Çalışır?
+    </h2>
+
+    <p style="color: #76533A;">
+        Üç basit adımda geçmişi keşfet!
+    </p>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 25px;">
+
+        <div style="flex: 1 1 200px; background-color: #FFFAF3; border: 1px solid #D8C3A5; border-radius: 20px; padding: 25px;">
+
+            <div style="font-size: 45px;">📱</div>
+
+            <h3 style="color: #76533A;">01. Tara</h3>
+
+            <p style="line-height: 1.7;">
+                Öğrenme istasyonundaki QR kodu telefonunun kamerasıyla okut.
+            </p>
+
+        </div>
+
+        <div style="flex: 1 1 200px; background-color: #FFFAF3; border: 1px solid #D8C3A5; border-radius: 20px; padding: 25px;">
+
+            <div style="font-size: 45px;">📖</div>
+
+            <h3 style="color: #76533A;">02. Keşfet</h3>
+
+            <p style="line-height: 1.7;">
+                Tarihî eserlerin hikâyelerini ve ilginç bilgileri keşfet.
+            </p>
+
+        </div>
+
+        <div style="flex: 1 1 200px; background-color: #FFFAF3; border: 1px solid #D8C3A5; border-radius: 20px; padding: 25px;">
+
+            <div style="font-size: 45px;">🎓</div>
+
+            <h3 style="color: #76533A;">03. Öğren</h3>
+
+            <p style="line-height: 1.7;">
+                Mini quizleri çöz, bilgini test et ve puanını gör.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+       <h2 id="istasyonlar">Öğrenme İstasyonlarımız</h2>
+
+        <section>
+            
+<div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+
+    <img src="images/narmer.jpg"
+    alt="Narmer Paleti"
+    style="width: 130px; height: 160px; object-fit: cover; border-radius: 12px;">
+
+    <div style="flex: 1; min-width: 150px;">
+
+        <p style="font-size: 12px; letter-spacing: 2px; color: #76533A;">
+            İSTASYON 01
+        </p>
+
+        <h3>Taşlara Kazınan Tarih</h3>
+
+        <p>Narmer Paleti'nin gizemli hikâyesini keşfet.</p>
+
+        <button onclick="document.getElementById('narmer').hidden = false">
+            Keşfet →
+        </button>
+
+    </div>
+
+</div>
+
+    Keşfet
+</button>
+
+<div id="narmer" hidden>
+    <h3>Narmer Paleti</h3>
+
+<img src="images/narmer.jpg" alt="Narmer Paleti"
+style="width: 100%; max-width: 350px; border-radius: 12px; display: block; margin: 20px auto;">
+
+
+<p><strong>Dönem:</strong> MÖ 3100 civarı</p>
+<p><strong>Malzeme:</strong> Taş</p>
+<p><strong>Uygarlık:</strong> Antik Mısır</p>
+<p><strong>Bulunduğu yer:</strong> Hierakonpolis</p>
+
+<h3>Eserin Hikâyesi</h3>
+
+<p>Narmer Paleti, Antik Mısır tarihinin en önemli eserlerinden biridir. Aşağı ve Yukarı Mısır'ın birleşmesiyle ilişkilendirilir. Eserin iki yüzünde bulunan kabartmalar, Kral Narmer'in gücünü ve krallık anlayışını yansıtır.</p>
+
+<h3>Neden Önemli?</h3>
+
+<p>Bu eser, Antik Mısır'ın erken dönem yönetimini, sanatını ve dini sembollerini anlamamıza yardımcı olur.</p>
+
+<div style="background-color: #E8D9C4; padding: 20px; border-radius: 12px; margin-top: 20px;">
+    <h3>💡 Bunları Biliyor muydun?</h3>
+    <p>Narmer, paletin iki farklı yüzünde Aşağı ve Yukarı Mısır'ı temsil eden farklı taçlarla betimlenmiştir.</p>
+</div>
+
+<hr>
+
+<h3>🏺 Mini Quiz</h3>
+<p>Bakalım neler öğrendin!</p>
+
+<form id="narmerQuiz">
+
+    <p><strong>1. Narmer Paleti hangi uygarlığa aittir?</strong></p>
+
+    <label><input type="radio" name="n1" value="0" required> Antik Yunan</label><br>
+    <label><input type="radio" name="n1" value="1"> Antik Mısır</label><br>
+    <label><input type="radio" name="n1" value="0"> Roma</label><br>
+
+    <p><strong>2. Narmer Paleti hangi malzemeden yapılmıştır?</strong></p>
+
+    <label><input type="radio" name="n2" value="1" required> Taş</label><br>
+    <label><input type="radio" name="n2" value="0"> Altın</label><br>
+    <label><input type="radio" name="n2" value="0"> Ahşap</label><br>
+
+    <p><strong>3. Narmer Paleti hangi olayla ilişkilendirilir?</strong></p>
+
+    <label><input type="radio" name="n3" value="0" required> Piramitlerin inşası</label><br>
+    <label><input type="radio" name="n3" value="0"> Roma'nın kuruluşu</label><br>
+    <label><input type="radio" name="n3" value="1"> Aşağı ve Yukarı Mısır'ın birleşmesi</label><br>
+
+    <br>
+
+    <button type="button" onclick="narmerKontrol()">
+        Cevaplarımı Kontrol Et
+    </button>
+
+</form>
+
+<p> id="narmerSonuc" style="font-size: 20px; font-weight: bold;" aria-live="polite"></p>
+<button type="button" onclick="kartKapat('narmer')" style="margin-top: 20px;">
+    Bilgi Kartını Kapat ↑
+</button>
+<script>
+function narmerKontrol() {
+    let form = document.getElementById("narmerQuiz");
+
+    if (!form.reportValidity()) {
+        return;
+    }
+
+    let cevaplar = form.querySelectorAll("input:checked");
+    let puan = 0;
+
+    cevaplar.forEach(function(cevap) {
+        puan += Number(cevap.value);
+    });
+
+    document.getElementById("narmerSonuc").textContent =
+        "Sonucun: " + puan + "/3 doğru!";
+}
+</script>
+    
+</div>
+
+
+        </section>
+
+        <section>
+            
+<div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+
+    <img src="images/Kefren.jpg"
+    alt="Firavun Kefren"
+    style="width: 130px; height: 160px; object-fit: cover; border-radius: 12px;">
+
+    <div style="flex: 1; min-width: 150px;">
+
+        <p style="font-size: 12px; letter-spacing: 2px; color: #76533A;">
+            İSTASYON 02
+        </p>
+
+        <h3>Firavunların Dünyası</h3>
+
+        <p>Firavun Kefren'in dünyasına yolculuk yap.</p>
+
+      <button onclick="istasyonAcKapat('kefren', this)">
+    Keşfet →
+</button>
+
+    </div>
+
+</div>
+
+
+<div id="kefren" hidden>
+    <h3>Firavun Kefren</h3>
+
+<img src="images/Kefren.jpg" alt="Firavun Kefren Heykeli"
+style="width: 100%; max-width: 350px; border-radius: 12px; display: block; margin: 20px auto;">
+
+    
+<p><strong>Dönem:</strong> MÖ 26. yüzyıl</p>
+<p><strong>Malzeme:</strong> Diyorit taşı</p>
+<p><strong>Uygarlık:</strong> Antik Mısır</p>
+<p><strong>Hanedanlık:</strong> Dördüncü Hanedanlık</p>
+
+<h3>Firavunun Hikâyesi</h3>
+
+<p>Kefren, Antik Mısır'ın Eski Krallık döneminde hüküm sürmüş bir firavundur. Gize'deki ikinci büyük piramit onun adına yapılmıştır. Tahtında otururken betimlenen heykeli, firavunun gücünü ve otoritesini temsil eder.</p>
+
+<h3>Neden Önemli?</h3>
+
+<p>Kefren'in heykeli, Antik Mısır'ın heykel sanatını, dini inançlarını ve firavunların toplumdaki yerini anlamamıza yardımcı olur.</p>
+
+<div style="background-color: #E8D9C4; padding: 20px; border-radius: 12px; margin-top: 20px;">
+    <h3>💡 Bunları Biliyor muydun?</h3>
+    <p>Kefren'in heykelinde başının arkasında koruyucu tanrı Horus'u temsil eden bir şahin bulunur.</p>
+</div>
+
+<hr>
+
+<h3>🏺 Mini Quiz</h3>
+<p>Bakalım Firavun Kefren hakkında neler öğrendin!</p>
+
+<form id="kefrenQuiz">
+
+    <p><strong>1. Kefren hangi hanedanlık döneminde hüküm sürmüştür?</strong></p>
+
+    <label><input type="radio" name="k1" value="1" required> Dördüncü Hanedanlık</label><br>
+    <label><input type="radio" name="k1" value="0"> İkinci Hanedanlık</label><br>
+    <label><input type="radio" name="k1" value="0"> Altıncı Hanedanlık</label><br>
+
+    <p><strong>2. Kefren'in heykeli hangi malzemeden yapılmıştır?</strong></p>
+
+    <label><input type="radio" name="k2" value="0" required> Ahşap</label><br>
+    <label><input type="radio" name="k2" value="1"> Diyorit taşı</label><br>
+    <label><input type="radio" name="k2" value="0"> Altın</label><br>
+
+    <p><strong>3. Kefren'in heykelindeki şahin hangi tanrıyı temsil eder?</strong></p>
+
+    <label><input type="radio" name="k3" value="0" required> Ra</label><br>
+    <label><input type="radio" name="k3" value="0"> Anubis</label><br>
+    <label><input type="radio" name="k3" value="1"> Horus</label><br>
+
+    <br>
+
+    <button type="button" onclick="kefrenKontrol()">
+        Cevaplarımı Kontrol Et
+    </button>
+
+</form>
+
+<p id="kefrenSonuc" style="font-size: 20px; font-weight: bold;" aria-live="polite"></p>
+<button type="button" onclick="kartKapat('kefren')" style="margin-top: 20px;">
+    Bilgi Kartını Kapat ↑
+</button><script>
+function kefrenKontrol() {
+    let form = document.getElementById("kefrenQuiz");
+
+    if (!form.reportValidity()) {
+        return;
+    }
+
+    let cevaplar = form.querySelectorAll("input:checked");
+    let puan = 0;
+
+    cevaplar.forEach(function(cevap) {
+        puan += Number(cevap.value);
+    });
+
+    document.getElementById("kefrenSonuc").textContent =
+        "Sonucun: " + puan + "/3 doğru!";
+}
+</script>
+
+</div>
+
+        </section>
+
+        <section>
+            
+
+<div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+
+    <img src="images/arkeoloji.jpeg"
+    alt="Arkeolojik kazı"
+    style="width: 130px; height: 160px; object-fit: cover; border-radius: 12px;">
+
+    <div style="flex: 1; min-width: 150px;">
+
+        <p style="font-size: 12px; letter-spacing: 2px; color: #76533A;">
+            İSTASYON 03
+        </p>
+
+        <h3>Geçmişin Dedektifleri</h3>
+
+        <p>Arkeolojinin keşiflerle dolu dünyasına katıl.</p>
+
+        <button onclick="istasyonAcKapat('arkeoloji', this)">
+    Keşfet →
+</button>
+
+    </div>
+
+</div>
+<div id="arkeoloji" hidden>
+
+    <h3>Arkeolojik Keşifler</h3>
+
+    <img src="images/arkeoloji.jpeg" alt="Arkeolojik kazı"
+    style="width: 100%; max-width: 350px; border-radius: 12px; display: block; margin: 20px auto;">
+
+    <p><strong>Bilim dalı:</strong> Arkeoloji</p>
+    <p><strong>Araştırma alanı:</strong> Geçmiş uygarlıklar</p>
+    <p><strong>Araçlar:</strong> Fırça, mala ve ölçüm aletleri</p>
+    <p><strong>Amaç:</strong> Geçmişi anlamak ve korumak</p>
+
+    <h3>Geçmişin İzinde</h3>
+
+    <p>Arkeoloji, geçmişte yaşamış insanların kültürlerini ve yaşam biçimlerini maddi kalıntılar aracılığıyla inceleyen bilim dalıdır. Arkeologlar kazılarda heykeller, çömlekler, takılar ve tarihî yapılar gibi kalıntıları araştırırlar.</p>
+
+    <h3>Arkeolojik Kazılar Nasıl Yapılır?</h3>
+
+    <p>Arkeologlar toprağı dikkatli bir şekilde kazarlar. Buldukları eserlerin zarar görmemesi için küçük aletler ve fırçalar kullanırlar. Eserlerin bulunduğu yerleri kaydeder, fotoğraflar ve incelerler.</p>
+
+    <h3>Neden Önemli?</h3>
+
+    <p>Arkeolojik keşifler, Antik Mısır'ın günlük yaşamını, dini inançlarını, sanatını ve geleneklerini anlamamıza yardımcı olur.</p>
+
+    <div style="background-color: #E8D9C4; padding: 20px; border-radius: 12px; margin-top: 20px;">
+        <h3>💡 Bunları Biliyor muydun?</h3>
+        <p>Arkeologlar için bir eserin bulunduğu yer ve çevresindeki diğer kalıntılar, eserin kendisi kadar önemli olabilir.</p>
+    </div>
+
+<hr>
+
+<h3>🏺 Mini Quiz</h3>
+<p>Bakalım ne kadar iyi bir geçmiş dedektifisin!</p>
+
+<form id="arkeolojiQuiz">
+
+    <p><strong>1. Arkeoloji neyi inceler?</strong></p>
+
+    <label><input type="radio" name="a1" value="0" required> Gelecekteki teknolojileri</label><br>
+    <label><input type="radio" name="a1" value="1"> Geçmiş uygarlıkları</label><br>
+    <label><input type="radio" name="a1" value="0"> Hava olaylarını</label><br>
+
+    <p><strong>2. Arkeologlar hassas eserleri temizlerken hangi aracı kullanabilir?</strong></p>
+
+    <label><input type="radio" name="a2" value="1" required> Fırça</label><br>
+    <label><input type="radio" name="a2" value="0"> Çekiç</label><br>
+    <label><input type="radio" name="a2" value="0"> Testere</label><br>
+
+    <p><strong>3. Arkeolojik kazıların temel amacı nedir?</strong></p>
+
+    <label><input type="radio" name="a3" value="0" required> Hazine satmak</label><br>
+    <label><input type="radio" name="a3" value="0"> Yeni binalar yapmak</label><br>
+    <label><input type="radio" name="a3" value="1"> Geçmişi anlamak ve korumak</label><br>
+
+    <br>
+
+    <button type="button" onclick="arkeolojiKontrol()">
+        Cevaplarımı Kontrol Et
+    </button>
+
+</form>
+
+<p id="arkeolojiSonuc" style="font-size: 20px; font-weight: bold;" aria-live="polite"></p>
+<button type="button" onclick="kartKapat('arkeoloji')" style="margin-top: 20px;">
+    Bilgi Kartını Kapat ↑
+</button><script>
+function arkeolojiKontrol() {
+    let form = document.getElementById("arkeolojiQuiz");
+
+    if (!form.reportValidity()) {
+        return;
+    }
+
+    let cevaplar = form.querySelectorAll("input:checked");
+    let puan = 0;
+
+    cevaplar.forEach(function(cevap) {
+        puan += Number(cevap.value);
+    });
+
+    document.getElementById("arkeolojiSonuc").textContent =
+        "Sonucun: " + puan + "/3 doğru!";
+}
+</script>
+
+</div>
+
+        </section>
+    </main>
+
+<footer style="background-color: #543A29; color: #F2E9DC; text-align: center; padding: 35px 20px; margin-top: 30px;">
+
+    <h2>QRİZ</h2>
+
+    <p>Tara, Keşfet, Öğren!</p>
+
+    <p>QRİZ, müze ziyaretlerini interaktif bir öğrenme deneyimine dönüştüren bir eğitim girişimidir.</p>
+
+    <p>Teknolojiyle geçmişi keşfet, öğrenmenin yeni yoluyla tanış.</p>
+
+    <hr style="border: 0; border-top: 1px solid #D8C3A5; margin: 20px 0;">
+
+    <p style="font-size: 13px;">
+        © 2026 QRİZ | Eğitim Start-up Girişimcilik Projesi
+    </p>
+
+</footer>
+
+
+<script>
+const istasyonlar = ["narmer", "kefren", "arkeoloji"];
+
+istasyonlar.forEach(function(istasyon) {
+
+    let sonuc = document.getElementById(istasyon + "Sonuc");
+
+    let kayitliSonuc = localStorage.getItem(istasyon + "Puan");
+
+    if (kayitliSonuc !== null) {
+        sonuc.textContent = "Önceki " + kayitliSonuc;
+    }
+
+    let takip = new MutationObserver(function() {
+        localStorage.setItem(
+            istasyon + "Puan",
+            sonuc.textContent
+        );
+    });
+
+    takip.observe(sonuc, {
+        childList: true,
+        characterData: true,
+        subtree: true
+    });
+
+});
+</script>
+
+<script>
+const baglanti = new URLSearchParams(window.location.search);
+const secilenIstasyon = baglanti.get("istasyon");
+
+if (["narmer", "kefren", "arkeoloji"].includes(secilenIstasyon)) {
+
+    const bilgiKarti = document.getElementById(secilenIstasyon);
+
+    if (bilgiKarti) {
+        bilgiKarti.hidden = false;
+
+        bilgiKarti.scrollIntoView({
+            behavior: "smooth"
+        });
+    }
+}
+</script>
+
+<script>
+function istasyonAcKapat(id, buton) {
+
+    let kart = document.getElementById(id);
+
+    kart.hidden = !kart.hidden;
+
+    buton.textContent = kart.hidden
+        ? "Keşfet →"
+        : "Kapat ↑";
+}
+
+document.querySelectorAll("button[onclick^='istasyonAcKapat']").forEach(function(buton) {
+    let id = buton.getAttribute("onclick").split("'")[1];
+    let kart = document.getElementById(id);
+
+    if (kart && !kart.hidden) {
+        buton.textContent = "Kapat ↑";
+    }
+});
+</script>
+
+<script>
+function kartKapat(id) {
+
+    let kart = document.getElementById(id);
+    let istasyon = kart.closest("section");
+
+    kart.hidden = true;
+
+    let buton = istasyon.querySelector(
+        "button[onclick^='istasyonAcKapat']"
+    );
+
+    if (buton) {
+        buton.textContent = "Keşfet →";
+    }
+
+    istasyon.scrollIntoView({
+        behavior: "smooth"
+    });
+}
+</script>
+
+</body>
+</html>
+
