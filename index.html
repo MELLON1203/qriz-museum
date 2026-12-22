@@ -224,16 +224,15 @@ button:hover {
 
         <p>Narmer Paleti'nin gizemli hikâyesini keşfet.</p>
 
-        <button onclick="document.getElementById('narmer').hidden = false">
-            Keşfet →
-        </button>
+       <button onclick="istasyonAcKapat('narmer', this)">
+    Keşfet →
+</button>
 
     </div>
 
 </div>
 
-    Keşfet
-</button>
+    
 
 <div id="narmer" hidden>
     <h3>Narmer Paleti</h3>
@@ -292,8 +291,7 @@ style="width: 100%; max-width: 350px; border-radius: 12px; display: block; margi
     </button>
 
 </form>
-
-<p> id="narmerSonuc" style="font-size: 20px; font-weight: bold;" aria-live="polite"></p>
+<p id="narmerSonuc" style="font-size: 20px; font-weight: bold;" aria-live="polite"></p>
 <button type="button" onclick="kartKapat('narmer')" style="margin-top: 20px;">
     Bilgi Kartını Kapat ↑
 </button>
@@ -464,7 +462,7 @@ function kefrenKontrol() {
 
     <h3>Arkeolojik Keşifler</h3>
 
-    <img src="images/arkeoloji.jpeg" alt="Arkeolojik kazı"
+    <img src="images/Arkeoloji.jpeg" alt="Arkeolojik kazı"
     style="width: 100%; max-width: 350px; border-radius: 12px; display: block; margin: 20px auto;">
 
     <p><strong>Bilim dalı:</strong> Arkeoloji</p>
